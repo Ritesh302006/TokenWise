@@ -1,0 +1,6 @@
+{
+  "name": "TokenWise",
+  "description": "Stop Overpaying for AI APIs. Analyze your LLM usage, discover cheaper models, and reduce your AI infrastructure costs without compromising quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
