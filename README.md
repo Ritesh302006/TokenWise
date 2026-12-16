@@ -10,7 +10,7 @@ TokenWise is a free workload-analysis tool for developers, founders, and enginee
 https://github.com/user-attachments/assets/89e4ec56-234c-48f8-98af-767729ded7e9
 
 
-**Repository:** 
+**Repository:** https://github.com/Ritesh302006/TokenWise
 
 ---
 
