@@ -6,6 +6,10 @@ TokenWise is a free workload-analysis tool for developers, founders, and enginee
 
 **Live app:**  https://token-wise-virid.vercel.app/
 **Demo video:** 
+
+https://github.com/user-attachments/assets/89e4ec56-234c-48f8-98af-767729ded7e9
+
+
 **Repository:** 
 
 ---
@@ -14,9 +18,15 @@ TokenWise is a free workload-analysis tool for developers, founders, and enginee
 
 
 
-| Workload input | Cost analysis results | Shareable report |
-|---|---|---|
-| `![Workload input](docs/screenshots/workload-input.png)` | `![Results dashboard](docs/screenshots/results-dashboard.png)` | `![Shareable report](docs/screenshots/shareable-report.png)` |
+<img width="1897" height="851" alt="Screenshot 2026-12-16 100716" src="https://github.com/user-attachments/assets/47b2c811-0310-459f-a133-99829aabbd57" />
+
+<img width="1897" height="762" alt="Screenshot 2026-12-16 100735" src="https://github.com/user-attachments/assets/41e88db9-d54d-4a91-8671-6e7abec30c85" />
+
+<img width="1886" height="832" alt="Screenshot 2026-12-16 100802" src="https://github.com/user-attachments/assets/e0a4f3c8-bcaa-4807-8b3e-78be1a623966" />
+
+
+<img width="1903" height="847" alt="Screenshot 2026-12-16 100816" src="https://github.com/user-attachments/assets/823b2803-93eb-45ab-9dca-4308b7509f22" />
+
 
 Suggested screenshots:
 1. The workload form, including multiple workload lines and the plain-English intake.
